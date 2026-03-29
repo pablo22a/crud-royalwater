@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+*.tmp
+*.cache
+
+# Local secrets
+.env
+.env.*
+config/app_config.local.php
+
+# SQL backups
+respaldo/*.sql
+!respaldo/.gitkeep
+
+# Archives
+*.zip
+*.tar
+*.gz
